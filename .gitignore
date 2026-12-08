@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.expo/
+dist/
+web-build/
+.DS_Store
+source_output.txt

@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "KrishiBondhu",
+    "slug": "krishibondhu",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow KrishiBondhu to access your photos to scan crops and attach news photos.",
+          "cameraPermission": "Allow KrishiBondhu to use the camera to scan crop leaves."
+        }
+      ]
+    ]
+  }
+}
